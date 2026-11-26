@@ -1,0 +1,114 @@
+RC_BUILD=0
+Test project C:/Users/User/Strata-Adrian-control/runs/stack5-20261126/build
+      Start  1: file_expert_source_test
+ 1/50 Test  #1: file_expert_source_test ..........   Passed    0.35 sec
+      Start  2: vmm_test
+ 2/50 Test  #2: vmm_test .........................   Passed    0.14 sec
+      Start  3: expert_profile_save_test
+ 3/50 Test  #3: expert_profile_save_test .........   Passed    0.02 sec
+      Start  4: expert_profile_version_test
+ 4/50 Test  #4: expert_profile_version_test ......   Passed    0.03 sec
+      Start  5: dequant_s2_parity
+ 5/50 Test  #5: dequant_s2_parity ................   Passed    0.17 sec
+      Start  6: s2_gemv_parity
+ 6/50 Test  #6: s2_gemv_parity ...................   Passed    0.12 sec
+      Start  7: mmvq_multi_parity
+ 7/50 Test  #7: mmvq_multi_parity ................   Passed    0.40 sec
+      Start  8: mmvq_il_parity
+ 8/50 Test  #8: mmvq_il_parity ...................   Passed    1.08 sec
+      Start  9: pdl_parity
+ 9/50 Test  #9: pdl_parity .......................   Passed    0.50 sec
+      Start 10: iq_multi_parity
+10/50 Test #10: iq_multi_parity ..................   Passed    1.15 sec
+      Start 11: dma_batch_parity
+11/50 Test #11: dma_batch_parity .................   Passed    2.41 sec
+      Start 12: dma_batch_registered_parity
+12/50 Test #12: dma_batch_registered_parity ......   Passed    2.42 sec
+      Start 13: gdn_rec_parity
+13/50 Test #13: gdn_rec_parity ...................   Passed    2.32 sec
+      Start 14: gemm_bf16_parity
+14/50 Test #14: gemm_bf16_parity .................   Passed    2.51 sec
+      Start 15: native_grouped_parity
+15/50 Test #15: native_grouped_parity ............   Passed    0.94 sec
+      Start 16: shared_expert_parity
+16/50 Test #16: shared_expert_parity .............   Passed    0.15 sec
+      Start 17: verify_parity
+17/50 Test #17: verify_parity ....................   Passed    0.19 sec
+      Start 18: gr_parity
+18/50 Test #18: gr_parity ........................   Passed    0.33 sec
+      Start 19: gdn_parity
+19/50 Test #19: gdn_parity .......................   Passed    0.26 sec
+      Start 20: s2_gemv_q8_parity
+20/50 Test #20: s2_gemv_q8_parity ................   Passed    0.12 sec
+      Start 21: sampler_parity
+21/50 Test #21: sampler_parity ...................   Passed    0.87 sec
+      Start 22: spec_verify_parity
+22/50 Test #22: spec_verify_parity ...............   Passed    2.37 sec
+      Start 23: sampler_parity_one_block
+23/50 Test #23: sampler_parity_one_block .........   Passed    1.13 sec
+      Start 24: sampler_parity_old
+24/50 Test #24: sampler_parity_old ...............   Passed    3.09 sec
+      Start 25: decode_cluster_parity
+25/50 Test #25: decode_cluster_parity ............   Passed    0.12 sec
+      Start 26: rope_parity
+26/50 Test #26: rope_parity ......................   Passed    0.13 sec
+      Start 27: quantize_act_parity
+27/50 Test #27: quantize_act_parity ..............   Passed    0.16 sec
+      Start 28: route_window_parity
+28/50 Test #28: route_window_parity ..............   Passed    0.15 sec
+      Start 29: router_top10_parity
+29/50 Test #29: router_top10_parity ..............   Passed    0.13 sec
+      Start 30: native_multi_parity
+30/50 Test #30: native_multi_parity ..............   Passed    0.18 sec
+      Start 31: kv_steps_parity
+31/50 Test #31: kv_steps_parity ..................   Passed    0.16 sec
+      Start 32: resident_plan_parity
+32/50 Test #32: resident_plan_parity .............   Passed    0.16 sec
+      Start 33: gr_multi_parity
+33/50 Test #33: gr_multi_parity ..................   Passed    0.21 sec
+      Start 34: s_gemv_parity
+34/50 Test #34: s_gemv_parity ....................   Passed    0.13 sec
+      Start 35: elementwise_parity
+35/50 Test #35: elementwise_parity ...............   Passed    0.15 sec
+      Start 36: bf16_gemv_parity
+36/50 Test #36: bf16_gemv_parity .................   Passed    0.20 sec
+      Start 37: s_gemv_q8k_parity
+37/50 Test #37: s_gemv_q8k_parity ................   Passed    0.13 sec
+      Start 38: qsa_parity
+38/50 Test #38: qsa_parity .......................   Passed    0.49 sec
+      Start 39: qsa_topk_parity
+39/50 Test #39: qsa_topk_parity ..................   Passed    0.66 sec
+      Start 40: ple_parity
+40/50 Test #40: ple_parity .......................***Failed    0.04 sec
+ple_parity: required PLE table is missing or incompatible: ../../Q2_0/Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-00002-of-00002.gguf (cannot open ../../Q2_0/Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-00002-of-00002.gguf)
+STRATA_CNT mmvq b6_mmvq_rows=0 q80_rows1=0
+
+      Start 41: kv_q8_parity
+41/50 Test #41: kv_q8_parity .....................   Passed    0.16 sec
+      Start 42: kv_stream_parity
+42/50 Test #42: kv_stream_parity .................   Passed    9.13 sec
+      Start 43: kv_hybrid_parity
+43/50 Test #43: kv_hybrid_parity .................   Passed    0.32 sec
+      Start 44: kv_q4_parity
+44/50 Test #44: kv_q4_parity .....................   Passed    0.14 sec
+      Start 45: verify_batch_parity
+45/50 Test #45: verify_batch_parity ..............   Passed    0.23 sec
+      Start 46: cvec_parity
+46/50 Test #46: cvec_parity ......................   Passed    0.20 sec
+      Start 47: s2_expert_grouped_parity
+47/50 Test #47: s2_expert_grouped_parity .........   Passed    0.23 sec
+      Start 48: platform_memory_test
+48/50 Test #48: platform_memory_test .............   Passed    0.10 sec
+      Start 49: ple_reader_selftest
+49/50 Test #49: ple_reader_selftest ..............   Passed   16.83 sec
+      Start 50: cuda_device_selftest
+50/50 Test #50: cuda_device_selftest .............   Passed    0.15 sec
+
+98% tests passed, 1 tests failed out of 50
+
+Total Test time (real) =  55.01 sec
+
+The following tests FAILED:
+	 40 - ple_parity (Failed)
+Errors while running CTest
+RC_CTEST=8

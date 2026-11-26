@@ -1,0 +1,7 @@
+{
+  "ab_minutes": 85,
+  "restore_after_minutes": 85,
+  "watchdog_minutes": 95,
+  "hard_minutes": 100,
+  "stop_now": false
+}

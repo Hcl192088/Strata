@@ -1,0 +1,53 @@
+{
+  "warmup": false,
+  "sampling": {},
+  "request_set": "C:/Users/User/Strata-Adrian-control/runs/stack5-20261126/chain/mqc_requests.json",
+  "arms": [
+    {
+      "name": "BOTH",
+      "exe": "C:\\Users\\User\\Strata-Adrian-control\\runs\\both-deploy-20261126\\exe\\strata.exe",
+      "sha": "F076A69645C00CE20F81240371365F6F4EE8A35963B11996F80DA33C35F031CB",
+      "env": {
+        "STRATA_EXP_MODE": "8",
+        "STRATA_ATTN_DAILY": "1",
+        "STRATA_ROUTE_PRIOR": "1.0",
+        "STRATA_ROUTE_TAIL_SKIP": "7"
+      },
+      "args": {}
+    },
+    {
+      "name": "STK",
+      "exe": "C:\\Users\\User\\Strata-Adrian-control\\runs\\stack5-20261126\\exe\\strata.exe",
+      "sha": "90924161F6256B989EF14416229AC410D5360EC7D2757738E8E2A5224D464AC4",
+      "env": {
+        "STRATA_EXP_MODE": "8",
+        "STRATA_ATTN_DAILY": "1",
+        "STRATA_ROUTE_PRIOR": "1.0",
+        "STRATA_ROUTE_TAIL_SKIP": "7",
+        "STRATA_B6_MMVQ_ROWS": "1",
+        "STRATA_GU_SWIGLU": "1",
+        "STRATA_Q80_ROWS1": "1",
+        "STRATA_GDN_CONVL2": "2"
+      },
+      "args": {}
+    },
+    {
+      "name": "STKX4",
+      "exe": "C:\\Users\\User\\Strata-Adrian-control\\runs\\stack5-20261126\\exe\\strata.exe",
+      "sha": "90924161F6256B989EF14416229AC410D5360EC7D2757738E8E2A5224D464AC4",
+      "env": {
+        "STRATA_EXP_MODE": "8",
+        "STRATA_ATTN_DAILY": "1",
+        "STRATA_ROUTE_PRIOR": "1.0",
+        "STRATA_ROUTE_TAIL_SKIP": "7",
+        "STRATA_B6_MMVQ_ROWS": "1",
+        "STRATA_GU_SWIGLU": "1",
+        "STRATA_Q80_ROWS1": "1",
+        "STRATA_GDN_CONVL2": "2"
+      },
+      "args": {
+        "--mtp-max-t": "4"
+      }
+    }
+  ]
+}
